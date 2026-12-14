@@ -14,9 +14,9 @@
     <ItemGroup>
         <PackageReference Include="FakeItEasy" Version="9.0.1" />
         <PackageReference Include="FluentAssertions" Version="8.11.0" />
-        <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="11.0.0" />
-        <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="11.0.0" />
-        <PackageReference Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.1" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="11.0.1" />
+        <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="11.0.1" />
+        <PackageReference Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.1.0" />
         <PackageReference Include="Testcontainers.PostgreSql" Version="4.17.0" />
         <!-- The "mtp-v2" variant pins Microsoft.Testing.Platform v2; the plain
              xunit.v3 metapackage would pull MTP v1 instead. -->
